@@ -46,7 +46,7 @@ class ResNet18(nn.Module):
     def __init__(self, num_classes=2):  # 2 possible outputs: Cancerous/Noncancerous
         super(ResNet18, self).__init__()
         self.in_channels = 64
-        self.conv1 = nn.conv1 = nn.Conv2d(
+        self.conv1 = nn.Conv2d(
             3, 64, kernel_size=3, stride=1, padding=1, bias=False
         )
         self.bn1 = nn.BatchNorm2d(64)
